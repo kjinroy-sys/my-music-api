@@ -1,0 +1,15 @@
+# Netscape HTTP Cookie File
+# https://curl.haxx.se/rfc/cookie_spec.html
+# This is a generated file! Do not edit.
+
+.youtube.com	TRUE	/	TRUE	1812111242	PREF	f4=4000000&tz=Asia.Seoul
+.youtube.com	TRUE	/	TRUE	1777553041	GPS	1
+.youtube.com	TRUE	/	TRUE	1809087242	__Secure-1PSIDTS	sidts-CjUBhkeRd5BaZlVB3O1znJv6beQQjzS9kr6ae0c_RfkT10dXZvYDFAsia6TR_IoBjKMsA4LvcRAA
+.youtube.com	TRUE	/	TRUE	1809087242	__Secure-3PSIDTS	sidts-CjUBhkeRd5BaZlVB3O1znJv6beQQjzS9kr6ae0c_RfkT10dXZvYDFAsia6TR_IoBjKMsA4LvcRAA
+.youtube.com	TRUE	/	TRUE	1812111242	__Secure-3PAPISID	_cIghGr9FAhtTxJB/Aj6SzNx8yzOsXqItz
+.youtube.com	TRUE	/	TRUE	1812111242	__Secure-3PSID	g.a0009gjfVNFnwe-9pQNMxVYVZy_0FYXk5fB8FL3YzhmJevDyAysR6obrqVBdvI3SgLBBOB3FzwACgYKAZsSARcSFQHGX2MiMuUUggVB2_fb-neKJ22N-xoVAUF8yKpgGvWsYag0sy5urxy7dgDj0076
+.youtube.com	TRUE	/	TRUE	1793103241	VISITOR_INFO1_LIVE	ZAMU7LUYoBc
+.youtube.com	TRUE	/	TRUE	1793103241	VISITOR_PRIVACY_METADATA	CgJLUhIEGgAgDw%3D%3D
+.youtube.com	TRUE	/	TRUE	0	YSC	rymCzjgjGbk
+.youtube.com	TRUE	/	TRUE	1793103241	__Secure-ROLLOUT_TOKEN	CIuquIDqrYyGAxDAuc7lxMeTAxiFpIqxxpWUAw%3D%3D
+.youtube.com	TRUE	/	TRUE	1793103242	__Secure-YNID	18.YT=FqEepumiCCk9dqybH4LbGPctg3vQVsaCYTcvic7irzQs3rutdn2lnqhqY5g-DgRRi9QSs5aHNYYuG8HOGzTXKX2R2RaPT1Y5VJWWgiWw1DyYG1pgqrgHJhEUAGJkOawtSB0X55kAVlnQSYK7AZESgkneaiwDE_OTeVlYxj-hWBnpjMvFDdhalUzfPzwhGZT1fU3XJN6iizj6jV15JXzv7g4Et9Eeiw8xjDzwhdi6AvLUWml7R-qmCZqyPjc3FTPz8tfITGKy080I-HE3yBnpO45FvATrk9xH9Vsg9fnDX2mNU7g6m-6yhqajAhbeJlfOnieeeQ65ANbDvIBDFlmqog
